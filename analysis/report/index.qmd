@@ -367,9 +367,6 @@ ggpairs(
 
 ![Penguin research in progress](media/images/ambiance2.png){.img-fluid height=3.5in}
 
-*Midway through the analysis: time for a closer look
-at the models.*
-
 # Building a Model
 
 ## Simple Linear Regression
@@ -889,9 +886,7 @@ model_comparison |>
   scale_fill_viridis_d(option = "D")
 ```
 
-![Final reflections on the analysis](media/images/ambiance3.png){.img-fluid height=3.5in}
-
-*Stepping back to reflect on what the models revealed.*
+![Final reflections on the analysis](media/images/ambiance3.jpg){.img-fluid height=3.5in}
 
 # What Did We Learn?
 
